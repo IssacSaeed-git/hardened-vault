@@ -117,3 +117,5 @@ README.md            this file
 ```
 
 Photos and the overview card live in `../docs/`. The other project in this repository is the [Smart Barrier System](../smart-barrier/).
+
+![Hardened Vault wiring diagram](../docs/vault-wiring.png)
