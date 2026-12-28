@@ -90,3 +90,5 @@ Power the servo from a supply that can give it current. A servo stalling against
 ```
 smart_barrier.ino   the sketch
 ```
+
+![Smart Barrier wiring diagram](../docs/barrier-wiring.png)
